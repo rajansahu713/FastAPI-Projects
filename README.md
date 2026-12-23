@@ -46,6 +46,8 @@ This collection of projects demonstrates the versatility and capabilities of Fas
 
 20. Text-To-Sql with FastAPI: A FastAPI-based project that enables text-to-sql functionality.
 
+21. [BackgroundTasks and a local worker](BackgroundTasks-and-a-worker) compares two HTTP 202 responses and shows how to finish a pending calculation after the FastAPI process exits.
+
 ## Instructions
 Follow the project-specific instructions provided in the README.md file within each project directory.
 
